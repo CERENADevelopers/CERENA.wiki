@@ -1,7 +1,6 @@
 
-### ACME: A toolbox for the simulation and analysis of stochastic chemical kinetics
+### ACME: A toolbox for the simulation and analysis of stochastic chemical kinetics   
 
-##### Welcome to the ACME toolbox Documentation  
 
 ACME is a MATLAB-based toolbox for the simulation of biochemical reaction networks using approximations to the solution of the chemical master equation.  
 
