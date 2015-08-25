@@ -6,7 +6,9 @@
 ACME is a MATLAB-based toolbox for the simulation of biochemical reaction networks using approximations to the solution of the chemical master equation.  
 
 This wiki provides a short summary of the toolbox's [Features](https://github.com/akazeroonian/ACME/wiki/Features) as well as an in-depth [Description](https://github.com/akazeroonian/ACME/wiki/Description).   
+
 To get started with the ACME toolbox see [Installation](https://github.com/akazeroonian/ACME/wiki/Installation).  
+
 And if you've got it all configured but aren't sure what to do next see [Using ACME toolbox](https://github.com/akazeroonian/ACME/wiki/UsingACME).
 
 For common questions see [FAQ](https://github.com/akazeroonian/ACME/wiki/FAQ).  
