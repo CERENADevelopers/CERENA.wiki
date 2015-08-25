@@ -1,3 +1,3 @@
-@akazeroonian & @JanHasenauer - ACME toolbox related questions   
+_@akazeroonian_ & _@JanHasenauer_ - ACME toolbox related questions   
 ***
-@nick4git - github page requests
+_@nick4git_ - github page requests
