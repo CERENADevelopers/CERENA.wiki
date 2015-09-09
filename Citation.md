@@ -1,3 +1,1 @@
-**ACME: A toolbox for the simulation and analysis of stochastic chemical kinetics**   
-Atefeh Kazeroonian, Fabian Fröhlich, Andreas Raue, Fabian J.
-Theis and Jan Hasenauer
+Hasenauer, J., Wolf, V., Kazeroonian, A., and Theis, F. J. (2014). Method of conditional moments (MCM) for the chemical master equation. Journal of Mathematical Biology, 69(3), 687–735.
