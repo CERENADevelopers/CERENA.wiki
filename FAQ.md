@@ -50,8 +50,9 @@
 
     Q: For which parameters are the sensitivity equations derived and simulated?
 
-    A: The sensitivity equations are derived for all non-constant parameters, i.e. those defined as 
-       System.parameter and not as System.kappa. However, when calling the simulation MEX-file, 
-       the user can specify which sensitivity equations are to be solved. Please refer to 
+    A: The sensitivity equations are derived for all non-constant parameters, 
+       i.e. those defined as System.parameter and not as System.kappa. However, 
+       when calling the simulation MEX-file, the user can specify which 
+       sensitivity equations are to be solved. Please refer to 
        "Sensitivity Analysis" Section in the ACME documentation for more details.
 
