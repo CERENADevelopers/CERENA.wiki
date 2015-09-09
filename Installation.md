@@ -13,5 +13,9 @@ To use ACME, `install ACME.m` must be run at the beginning of each MATLAB sessio
 #### Requirements:
 * MATLAB
 * MATLAB Symbolic Math Toolbox
-* SUNDIALS CVODES and IDAS packages
-* SBML Toolbox
+* SUNDIALS CVODES and IDAS packages (are included in the ACME.tar)  
+(_Hindmarsh, A. C., Brown, P. N., Grant, K. E., Lee, S. L., Serban, R., Shumaker, D. E., and Woodward, C. S. (2005). SUNDIALS: Suite of Nonlinear and_
+_Differential/Algebraic Equation Solvers. ACM T. Math. Software, 31(3), 363–396_) 
+
+* SBML Toolbox   
+(_Keating, S. M., Bornstein, B. J., Finney, A., and Hucka M. (2006) SBMLToolbox: an SBML toolbox for MATLAB users.  Bioinformatics, 22(10):1275–1277._)
