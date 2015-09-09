@@ -18,9 +18,10 @@
 
     Q: How can I define observables/measured variables?
     
-    A: The observables can be defined as outputs of the system. Corresponding scaling and offset parameters
-       can also be defined as additional parameters of the system. Please refer to the
-       "Model definition file" Section in the ACME documentation for more details.
+    A: The observables can be defined as outputs of the system. Corresponding 
+       scaling and offset parameters can also be defined as additional 
+       parameters of the system. Please refer to the "Model definition file" 
+       section in the ACME documentation for more details.
 
 ***
 
