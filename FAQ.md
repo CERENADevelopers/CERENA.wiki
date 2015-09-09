@@ -1,8 +1,10 @@
-    Q: Should I provide the initial conditions in molecule numbers or concentrations?
+    Q: Should I provide the initial conditions in 
+       molecule numbers or concentrations?
 
-    A: The initial conditions should always be provided in molecule numbers. If the equations are to be
-       provided for concentrations, the user-provided initial conditions will be automatically 
-       converted to concentrations.
+    A: The initial conditions should always be provided in 
+       molecule numbers. If the equations are to be
+       provided for concentrations, the user-provided initial 
+       conditions will be automatically converted to concentrations.
 
 ***
 
