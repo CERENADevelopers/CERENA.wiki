@@ -11,8 +11,9 @@
        with the simulation?
     
     A: To evaluate a least-squares likelihood function, one should use the 
-       llhwrapper to compile the simulation files. Please refer to the 
-       llhwrapper section in the ACME documentation for more details.
+       llhwrapper to compile the simulation files. 
+       Please refer to the llhwrapper section in the ACME documentation 
+       for more details.
 
 ***
 
@@ -20,23 +21,30 @@
     
     A: The observables can be defined as outputs of the system. Corresponding 
        scaling and offset parameters can also be defined as additional 
-       parameters of the system. Please refer to the "Model definition file" 
-       section in the ACME documentation for more details.
+       parameters of the system. 
+       Please refer to the "Model definition file" section in the ACME 
+       documentation for more details.
 
 ***
 
-    Q: How can I change the initial condition after compiling the simulation files?
+    Q: How can I change the initial condition after compiling the 
+       simulation files?
 
-    A: The desired set of initial conditions can be passed to the simulation MEX-file as an input argument.
-       Please refer to the Numerical Simulation Chapter in the ACME documentation for more details.
+    A: The desired set of initial conditions can be passed to the simulation 
+       MEX-file as an input argument.
+       Please refer to the Numerical Simulation Chapter in the ACME documentation 
+       for more details.
 
 ***
 
-    Q: How do I specify the scale of the equations, e.g., molecule numbers or concentrations?
+    Q: How do I specify the scale of the equations, e.g., molecule numbers
+       or concentrations?
 
-    A: The scale of the equations depends on the selected modeling approach. Some approaches provide 
-       the equations only in concentration scale, and for others the desired scale can be specified. 
-       Please refer to "Selection of modeling approach" Section in the ACME documentation for more details.
+    A: The scale of the equations depends on the selected modeling approach. 
+       Some approaches provide the equations only in concentration scale, and 
+       for others the desired scale can be specified. 
+       Please refer to "Selection of modeling approach" section in the ACME 
+       documentation for more details.
 
 ***
 
