@@ -7,10 +7,12 @@
 
 ***
 
-    Q: How to evaluate a least-squares objective function together with the simulation
+    Q: How to evaluate a least-squares objective function together 
+       with the simulation?
     
-    A: To evaluate a least-squares likelihood function, one should use the llhwrapper to compile the 
-       simulation files. Please refer to the llhwrapper Section in the ACME documentation for more details.
+    A: To evaluate a least-squares likelihood function, one should use the 
+       llhwrapper to compile the simulation files. Please refer to the 
+       llhwrapper section in the ACME documentation for more details.
 
 ***
 
