@@ -4,7 +4,7 @@ The file can be unzipped by any unzip utilities, or by executing the following c
 
     tar xvf ACME.tar
 
-The unzipped ACME folder then can be stored in the desired directory.   
+The unzipped ACME folder then can be stored in a desired directory.   
    
 ***
 
