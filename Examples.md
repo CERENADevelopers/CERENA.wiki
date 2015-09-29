@@ -7,7 +7,7 @@ Upon activation, the Epo receptor triggers the phosphorylation of cytoplasmic ST
 
 The intermediate states npSTAT1 to npSTAT5 are used to model the delayed export of STAT from the nucleus.
 
-ACME can be used to describe the dynamics of JAK-STAT signaling pathway and proved to be more efficient than other packages/implementations.
+CERENA can be used to describe the dynamics of JAK-STAT signaling pathway and proved to be more efficient than other packages/implementations.
 
 
 ***
@@ -25,5 +25,5 @@ Transcription of mRNA takes place if the promotor is in the on-state, and the tr
 The model also incorporates a protein-induced activation of the promoter which establishes a positive feedback
 loop.
 
-This process was implemented and simulated in ACME and yielded results which agree well with the
+This process was implemented and simulated in CERENA and yielded results which agree well with the
 reference solution.
