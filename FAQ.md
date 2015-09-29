@@ -12,7 +12,7 @@
     
     A: To evaluate a least-squares likelihood function, one should use the 
        llhwrapper to compile the simulation files. 
-       Please refer to the llhwrapper section in the ACME documentation 
+       Please refer to the llhwrapper section in the CERENA documentation 
        for more details.
 
 ***
@@ -32,7 +32,7 @@
 
     A: The desired set of initial conditions can be passed to the simulation 
        MEX-file as an input argument.
-       Please refer to the Numerical Simulation Chapter in the ACME documentation 
+       Please refer to the Numerical Simulation Chapter in the CERENA documentation 
        for more details.
 
 ***
@@ -43,7 +43,7 @@
     A: The scale of the equations depends on the selected modeling approach. 
        Some approaches provide the equations only in concentration scale, and 
        for others the desired scale can be specified. 
-       Please refer to "Selection of modeling approach" section in the ACME 
+       Please refer to "Selection of modeling approach" section in the CERENA 
        documentation for more details.
 
 ***
@@ -54,5 +54,5 @@
        i.e. those defined as System.parameter and not as System.kappa. However, 
        when calling the simulation MEX-file, the user can specify which 
        sensitivity equations are to be solved. Please refer to 
-       "Sensitivity Analysis" Section in the ACME documentation for more details.
+       "Sensitivity Analysis" Section in the CERENA documentation for more details.
 
