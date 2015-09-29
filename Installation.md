@@ -13,7 +13,7 @@ To use CERENA, `install_CERENA.m` must be run at the beginning of each MATLAB se
 #### Requirements:
 * MATLAB
 * MATLAB Symbolic Math Toolbox
-* SUNDIALS CVODES and IDAS packages (are included in the ACME.tar)  
+* SUNDIALS CVODES and IDAS packages (are included in the CERENA.tar)  
 (_Hindmarsh, A. C., Brown, P. N., Grant, K. E., Lee, S. L., Serban, R., Shumaker, D. E., and Woodward, C. S. (2005). SUNDIALS: Suite of Nonlinear and_
 _Differential/Algebraic Equation Solvers. ACM T. Math. Software, 31(3), 363–396_) 
 
