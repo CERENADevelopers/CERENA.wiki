@@ -8,10 +8,10 @@ The unzipped CERENA folder then can be stored in a desired directory.
    
 ***
 
-To use CERENA, `install_CERENA.m` must be run at the beginning of each MATLAB session. This step adds the CERENA path to the top of MATLAB search path.   
+To use CERENA, `install_cerena.m` must be run at the beginning of each MATLAB session. This step adds the CERENA path to the top of MATLAB search path.   
 ***
 #### Requirements:
-* MATLAB
+* [MATLAB](http://www.mathworks.com/products/matlab/)
 * MATLAB Symbolic Math Toolbox
 * SUNDIALS CVODES and IDAS packages (are included in the CERENA.tar)  
 (_Hindmarsh, A. C., Brown, P. N., Grant, K. E., Lee, S. L., Serban, R., Shumaker, D. E., and Woodward, C. S. (2005). SUNDIALS: Suite of Nonlinear and_
