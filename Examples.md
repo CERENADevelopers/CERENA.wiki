@@ -1,6 +1,6 @@
 ## Simulation results for the JAK-STAT signaling pathway
 
-![Schematic of the JAK-STAT pathway](https://github.com/akazeroonian/ACME/blob/master/ACME/examples/JakStat/Jak_simulation_result.png)
+![Schematic of the JAK-STAT pathway](https://github.com/CERENADevelopers/CERENA/raw/gh-pages/images/Jak_simulation_result.png)
 
 Schematic of the simpliﬁed JAK-STAT signaling pathway.
 Upon activation, the Epo receptor triggers the phosphorylation of cytoplasmic STAT followed by dimerization and translocation of phosphorylated STAT into the nucleus.
@@ -15,7 +15,7 @@ CERENA can be used to describe the dynamics of JAK-STAT signaling pathway and pr
 
 ## The three-stage gene expression model
 
-![Three-stage gene expression model](https://github.com/akazeroonian/ACME/blob/master/ACME/examples/3_stages_gene_model.png)
+![Three-stage gene expression model](https://github.com/CERENADevelopers/CERENA/raw/gh-pages/images/3_stages_gene_model.png)
 
 The three-stage gene expression model (Shahrezaei and Swain, 2008) is extended by a feedback loop to introduce a nonlinearity.  
 
