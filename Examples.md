@@ -9,7 +9,7 @@ The intermediate states npSTAT1 to npSTAT5 are used to model the delayed export 
 
 CERENA can be used to describe the dynamics of JAK-STAT signaling pathway and proved to be more efficient than other packages/implementations.
 
-[1] _Raue A, Kreutz C, Maiwald T, Bachmann J, Schilling M, Klingm¨uller U, et al. Structural and practical_
+[1] _Raue A, Kreutz C, Maiwald T, Bachmann J, Schilling M, Klingmüller U, et al. Structural and practical_
 _identiﬁability analysis of partially observed dynamical models by exploiting the proﬁle likelihood. Bioinf._
 _2009 May;25(25):1923–1929._
 
