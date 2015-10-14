@@ -1,3 +1,3 @@
 
 
-See [Supplement](https://github.com/akazeroonian/ACME/blob/master/supplement.pdf) for detailed information regarding the usage of CERENA.
+See [Supplement](https://github.com/CERENADevelopers/CERENA/raw/master/CERENA/doc/CERENA_documentation.pdf) for detailed information regarding the usage of CERENA.
